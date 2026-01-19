@@ -1,0 +1,9 @@
+train: D:\Juli\self-study\Data Science\Project 2\United_States\train\images\train
+val: D:\Juli\self-study\Data Science\Project 2\United_States\train\images\val
+
+nc: 4
+names:
+  - long_crack
+  - transverse_crack
+  - alligator_crack
+  - pothole
